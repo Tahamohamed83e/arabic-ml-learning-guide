@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and secrets
+.env
+.venv/
+env/
+venv/
+kaggle.json
+*.token
+*.pem
+
+# Regenerated data and model artefacts
+*.csv
+*.parquet
+*.arff
+*.zip
+*.gz
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.onnx
+
+# Temporary / OS files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

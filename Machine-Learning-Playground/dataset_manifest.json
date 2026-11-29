@@ -1,0 +1,110 @@
+{
+  "r01_linear_regression": {
+    "status": "downloaded",
+    "rows": 442,
+    "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html",
+    "raw_path": "01_Regression\\r01_linear_regression\\data\\raw\\dataset.csv"
+  },
+  "r02_polynomial_regression": {
+    "status": "downloaded",
+    "rows": 5000,
+    "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html",
+    "raw_path": "01_Regression\\r02_polynomial_regression\\data\\raw\\dataset.csv"
+  },
+  "r03_ridge_regression": {
+    "status": "downloaded",
+    "rows": 93,
+    "source_url": "https://www.openml.org/d/569",
+    "raw_path": "01_Regression\\r03_ridge_regression\\data\\raw\\dataset.csv"
+  },
+  "r04_lasso_regression": {
+    "status": "downloaded",
+    "rows": 252,
+    "source_url": "https://www.openml.org/d/560",
+    "raw_path": "01_Regression\\r04_lasso_regression\\data\\raw\\dataset.csv"
+  },
+  "r05_elasticnet_regression": {
+    "status": "downloaded",
+    "rows": 1599,
+    "source_url": "https://www.openml.org/d/336",
+    "raw_path": "01_Regression\\r05_elasticnet_regression\\data\\raw\\dataset.csv"
+  },
+  "c01_logistic_regression": {
+    "status": "downloaded",
+    "rows": 768,
+    "source_url": "https://www.openml.org/d/37",
+    "raw_path": "02_Classification\\c01_logistic_regression\\data\\raw\\dataset.csv"
+  },
+  "c02_knn": {
+    "status": "downloaded",
+    "rows": 150,
+    "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html",
+    "raw_path": "02_Classification\\c02_knn\\data\\raw\\dataset.csv"
+  },
+  "c03_svm": {
+    "status": "downloaded",
+    "rows": 569,
+    "source_url": "https://www.openml.org/d/15",
+    "raw_path": "02_Classification\\c03_svm\\data\\raw\\dataset.csv"
+  },
+  "c04_decision_tree": {
+    "status": "downloaded",
+    "rows": 1728,
+    "source_url": "https://www.openml.org/d/40975",
+    "raw_path": "02_Classification\\c04_decision_tree\\data\\raw\\dataset.csv"
+  },
+  "c05_random_forest": {
+    "status": "downloaded",
+    "rows": 4601,
+    "source_url": "https://www.openml.org/d/44",
+    "raw_path": "02_Classification\\c05_random_forest\\data\\raw\\dataset.csv"
+  },
+  "c06_naive_bayes": {
+    "status": "downloaded",
+    "rows": 435,
+    "source_url": "https://www.openml.org/d/116",
+    "raw_path": "02_Classification\\c06_naive_bayes\\data\\raw\\dataset.csv"
+  },
+  "c07_gradient_boosting": {
+    "status": "downloaded",
+    "rows": 1000,
+    "source_url": "https://www.openml.org/d/31",
+    "raw_path": "02_Classification\\c07_gradient_boosting\\data\\raw\\dataset.csv"
+  },
+  "k01_kmeans": {
+    "status": "downloaded",
+    "rows": 178,
+    "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html",
+    "raw_path": "03_Clustering\\k01_kmeans\\data\\raw\\dataset.csv"
+  },
+  "k02_dbscan": {
+    "status": "downloaded",
+    "rows": 210,
+    "source_url": "https://www.openml.org/d/149",
+    "raw_path": "03_Clustering\\k02_dbscan\\data\\raw\\dataset.csv"
+  },
+  "k03_hierarchical": {
+    "status": "downloaded",
+    "rows": 1372,
+    "source_url": "https://www.openml.org/d/310",
+    "raw_path": "03_Clustering\\k03_hierarchical\\data\\raw\\dataset.csv"
+  },
+  "d01_pca": {
+    "status": "downloaded",
+    "rows": 1797,
+    "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+    "raw_path": "04_Dimensionality_Reduction\\d01_pca\\data\\raw\\dataset.csv"
+  },
+  "d02_tsne": {
+    "status": "downloaded",
+    "rows": 4000,
+    "source_url": "https://www.openml.org/d/32",
+    "raw_path": "04_Dimensionality_Reduction\\d02_tsne\\data\\raw\\dataset.csv"
+  },
+  "d03_umap": {
+    "status": "downloaded",
+    "rows": 2000,
+    "source_url": "https://www.openml.org/d/12",
+    "raw_path": "04_Dimensionality_Reduction\\d03_umap\\data\\raw\\dataset.csv"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__alpha": 0.1,
+    "model__fit_prior": true
+  },
+  "best_cv_score": 0.8887028650856639
+}

@@ -1,0 +1,27 @@
+{
+  "n_train": 348,
+  "n_test": 87,
+  "numeric_features": [],
+  "categorical_features": [
+    "handicapped-infants",
+    "water-project-cost-sharing",
+    "adoption-of-the-budget-resolution",
+    "physician-fee-freeze",
+    "el-salvador-aid",
+    "religious-groups-in-schools",
+    "anti-satellite-test-ban",
+    "aid-to-nicaraguan-contras",
+    "mx-missile",
+    "immigration",
+    "synfuels-corporation-cutback",
+    "education-spending",
+    "superfund-right-to-sue",
+    "crime",
+    "duty-free-exports",
+    "export-administration-act-south-africa"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": true,
+  "leakage_note": "Imputers/scalers/encoders are fitted inside the Pipeline on training folds only."
+}

@@ -1,0 +1,8 @@
+{
+  "best_params": {
+    "model__C": 10.0,
+    "model__gamma": "scale",
+    "model__kernel": "rbf"
+  },
+  "best_cv_score": 0.9757937590275472
+}

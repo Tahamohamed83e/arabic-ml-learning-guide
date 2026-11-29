@@ -1,0 +1,38 @@
+{
+  "project_id": "k01_kmeans",
+  "algorithm": "K-Means",
+  "category": "clustering",
+  "dataset_name": "scikit-learn: load_wine",
+  "source_kind": "sklearn",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html",
+  "target_description": "Cultivar label, used ONLY as external validation, never during fitting.",
+  "why_appropriate": "Three wine cultivars with 13 continuous chemical measurements; the true grouping provides an honest check of unsupervised structure.",
+  "notes": "",
+  "rows": 178,
+  "columns": 14,
+  "feature_columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:23.283268+00:00",
+  "openml_details": {}
+}

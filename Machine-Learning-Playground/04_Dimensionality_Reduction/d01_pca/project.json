@@ -1,0 +1,8 @@
+{
+  "project_id": "d01_pca",
+  "algorithm": "PCA",
+  "category": "dimensionality_reduction",
+  "dataset_name": "scikit-learn: load_digits",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "random_state": 42
+}

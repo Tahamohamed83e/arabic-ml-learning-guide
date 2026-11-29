@@ -1,0 +1,6 @@
+{
+  "best_params": {
+    "model__n_clusters": 3
+  },
+  "best_selection_score": 0.2848589191898987
+}

@@ -1,0 +1,53 @@
+{
+  "project_id": "r05_elasticnet_regression",
+  "algorithm": "ElasticNet Regression",
+  "category": "regression",
+  "dataset_name": "OpenML: wine-quality-red (v1)",
+  "source_kind": "openml",
+  "source_url": "https://www.openml.org/d/336",
+  "target_description": "Sensory quality score of red wine, integer 3-8 (categorical in OpenML, converted to numeric here).",
+  "why_appropriate": "Eleven physicochemical measurements with moderate redundancy; the L1/L2 mix is a practical compromise for correlated predictors.",
+  "notes": "",
+  "rows": 1599,
+  "columns": 12,
+  "feature_columns": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "5.0",
+    "5.0",
+    "5.0",
+    "6.0",
+    "5.0"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:22.990004+00:00",
+  "openml_details": {
+    "id": "40691",
+    "name": "wine-quality-red",
+    "version": "1",
+    "description_version": "1",
+    "format": "ARFF",
+    "upload_date": "2017-04-06T12:14:58",
+    "licence": "public",
+    "url": "https://openml.org/data/v1/download/4965268/wine-quality-red.arff",
+    "parquet_url": "https://data.openml.org/datasets/0004/40691/dataset_40691.pq",
+    "file_id": "4965268",
+    "default_target_attribute": "class",
+    "tag": "Kaggle",
+    "visibility": "public",
+    "status": "active",
+    "processing_date": "2018-10-04 07:19:40",
+    "md5_checksum": "789d107119b4bbdc8ae5a4f213af7542"
+  }
+}

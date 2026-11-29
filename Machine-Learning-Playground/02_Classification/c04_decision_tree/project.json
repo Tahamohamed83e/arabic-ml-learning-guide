@@ -1,0 +1,8 @@
+{
+  "project_id": "c04_decision_tree",
+  "algorithm": "Decision Tree",
+  "category": "classification",
+  "dataset_name": "OpenML: car (v2)",
+  "source_url": "https://www.openml.org/d/40975",
+  "random_state": 42
+}

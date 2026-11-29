@@ -1,0 +1,255 @@
+{
+  "shape": [
+    5000,
+    9
+  ],
+  "dtypes": {
+    "MedInc": "float64",
+    "HouseAge": "float64",
+    "AveRooms": "float64",
+    "AveBedrms": "float64",
+    "Population": "float64",
+    "AveOccup": "float64",
+    "Latitude": "float64",
+    "Longitude": "float64",
+    "target": "float64"
+  },
+  "missing_values": {
+    "MedInc": 0,
+    "HouseAge": 0,
+    "AveRooms": 0,
+    "AveBedrms": 0,
+    "Population": 0,
+    "AveOccup": 0,
+    "Latitude": 0,
+    "Longitude": 0,
+    "target": 0
+  },
+  "duplicate_rows": 0,
+  "numerical_summary": {
+    "MedInc": {
+      "count": 5000.0,
+      "mean": 3.84754784,
+      "std": 1.8908511956,
+      "min": 0.4999,
+      "25%": 2.553225,
+      "50%": 3.5114,
+      "75%": 4.6967,
+      "max": 15.0001
+    },
+    "HouseAge": {
+      "count": 5000.0,
+      "mean": 28.7386,
+      "std": 12.5304777489,
+      "min": 1.0,
+      "25%": 18.0,
+      "50%": 29.0,
+      "75%": 37.0,
+      "max": 52.0
+    },
+    "AveRooms": {
+      "count": 5000.0,
+      "mean": 5.4150519222,
+      "std": 2.6512023604,
+      "min": 0.8461538462,
+      "25%": 4.4160714286,
+      "50%": 5.2249497992,
+      "75%": 6.0407167958,
+      "max": 132.5333333333
+    },
+    "AveBedrms": {
+      "count": 5000.0,
+      "mean": 1.0965287102,
+      "std": 0.5740019474,
+      "min": 0.5,
+      "25%": 1.0045589352,
+      "50%": 1.0470383275,
+      "75%": 1.0972003165,
+      "max": 34.0666666667
+    },
+    "Population": {
+      "count": 5000.0,
+      "mean": 1424.9062,
+      "std": 1108.4695627557,
+      "min": 8.0,
+      "25%": 784.0,
+      "50%": 1163.5,
+      "75%": 1721.25,
+      "max": 16122.0
+    },
+    "AveOccup": {
+      "count": 5000.0,
+      "mean": 2.9643826566,
+      "std": 1.6423808614,
+      "min": 1.2635658915,
+      "25%": 2.4339803672,
+      "50%": 2.8220571735,
+      "75%": 3.2909973522,
+      "max": 83.1714285714
+    },
+    "Latitude": {
+      "count": 5000.0,
+      "mean": 35.585798,
+      "std": 2.1408649055,
+      "min": 32.54,
+      "25%": 33.93,
+      "50%": 34.22,
+      "75%": 37.6925,
+      "max": 41.86
+    },
+    "Longitude": {
+      "count": 5000.0,
+      "mean": -119.52165,
+      "std": 2.0062629827,
+      "min": -124.25,
+      "25%": -121.7425,
+      "50%": -118.47,
+      "75%": -117.99,
+      "max": -114.58
+    }
+  },
+  "categorical_summary": {},
+  "numerical_features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "categorical_features": [],
+  "outlier_counts_iqr": {
+    "MedInc": 175,
+    "HouseAge": 0,
+    "AveRooms": 112,
+    "AveBedrms": 333,
+    "Population": 303,
+    "AveOccup": 166,
+    "Latitude": 0,
+    "Longitude": 0
+  },
+  "target_summary": {
+    "count": 5000.0,
+    "mean": 2.05902765,
+    "std": 1.1489582131,
+    "min": 0.14999,
+    "25%": 1.19375,
+    "50%": 1.795,
+    "75%": 2.64175,
+    "max": 5.00001
+  },
+  "target_type": "continuous",
+  "correlation_matrix": {
+    "MedInc": {
+      "MedInc": 1.0,
+      "HouseAge": -0.1166624115,
+      "AveRooms": 0.3110637173,
+      "AveBedrms": -0.0437925542,
+      "Population": 0.0112819072,
+      "AveOccup": -0.0356650221,
+      "Latitude": -0.0850457112,
+      "Longitude": -0.0151241719,
+      "target": 0.6856120695
+    },
+    "HouseAge": {
+      "MedInc": -0.1166624115,
+      "HouseAge": 1.0,
+      "AveRooms": -0.1376544646,
+      "AveBedrms": -0.0569152587,
+      "Population": -0.3118209272,
+      "AveOccup": -0.0367301241,
+      "Latitude": 0.0240134568,
+      "Longitude": -0.1228246785,
+      "target": 0.1111242948
+    },
+    "AveRooms": {
+      "MedInc": 0.3110637173,
+      "HouseAge": -0.1376544646,
+      "AveRooms": 1.0,
+      "AveBedrms": 0.873149145,
+      "Population": -0.0683746164,
+      "AveOccup": -0.0202508016,
+      "Latitude": 0.0983549805,
+      "Longitude": -0.0274747094,
+      "target": 0.1374679397
+    },
+    "AveBedrms": {
+      "MedInc": -0.0437925542,
+      "HouseAge": -0.0569152587,
+      "AveRooms": 0.873149145,
+      "AveBedrms": 1.0,
+      "Population": -0.0577530244,
+      "AveOccup": -0.0313476253,
+      "Latitude": 0.06469308,
+      "Longitude": 0.0051093195,
+      "target": -0.0450399026
+    },
+    "Population": {
+      "MedInc": 0.0112819072,
+      "HouseAge": -0.3118209272,
+      "AveRooms": -0.0683746164,
+      "AveBedrms": -0.0577530244,
+      "Population": 1.0,
+      "AveOccup": 0.159752485,
+      "Latitude": -0.133021447,
+      "Longitude": 0.1217208362,
+      "target": -0.0188805287
+    },
+    "AveOccup": {
+      "MedInc": -0.0356650221,
+      "HouseAge": -0.0367301241,
+      "AveRooms": -0.0202508016,
+      "AveBedrms": -0.0313476253,
+      "Population": 0.159752485,
+      "AveOccup": 1.0,
+      "Latitude": -0.0874914988,
+      "Longitude": 0.0952103111,
+      "target": -0.1310877604
+    },
+    "Latitude": {
+      "MedInc": -0.0850457112,
+      "HouseAge": 0.0240134568,
+      "AveRooms": 0.0983549805,
+      "AveBedrms": 0.06469308,
+      "Population": -0.133021447,
+      "AveOccup": -0.0874914988,
+      "Latitude": 1.0,
+      "Longitude": -0.9263596121,
+      "target": -0.1492717104
+    },
+    "Longitude": {
+      "MedInc": -0.0151241719,
+      "HouseAge": -0.1228246785,
+      "AveRooms": -0.0274747094,
+      "AveBedrms": 0.0051093195,
+      "Population": 0.1217208362,
+      "AveOccup": 0.0952103111,
+      "Latitude": -0.9263596121,
+      "Longitude": 1.0,
+      "target": -0.0437140996
+    },
+    "target": {
+      "MedInc": 0.6856120695,
+      "HouseAge": 0.1111242948,
+      "AveRooms": 0.1374679397,
+      "AveBedrms": -0.0450399026,
+      "Population": -0.0188805287,
+      "AveOccup": -0.1310877604,
+      "Latitude": -0.1492717104,
+      "Longitude": -0.0437140996,
+      "target": 1.0
+    }
+  },
+  "top_target_correlations": {
+    "MedInc": 0.6856120694554666,
+    "Latitude": 0.14927171043867996,
+    "AveRooms": 0.13746793973459726,
+    "AveOccup": 0.13108776038050068,
+    "HouseAge": 0.11112429482742552,
+    "AveBedrms": 0.04503990257268664,
+    "Longitude": 0.04371409960472803,
+    "Population": 0.01888052868780471
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "01_Regression\\r01_linear_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r01_linear_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "01_Regression\\r01_linear_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r01_linear_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "01_Regression\\r01_linear_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r01_linear_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "01_Regression\\r01_linear_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r01_linear_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c01_logistic_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c01_logistic_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c01_logistic_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c01_logistic_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c01_logistic_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c01_logistic_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c01_logistic_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c01_logistic_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c04_decision_tree\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c04_decision_tree__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "03_Clustering\\k01_kmeans\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k01_kmeans__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "03_Clustering\\k01_kmeans\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k01_kmeans__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "03_Clustering\\k01_kmeans\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k01_kmeans__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "03_Clustering\\k01_kmeans\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k01_kmeans__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d01_pca\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d01_pca__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d01_pca\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d01_pca__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d01_pca\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d01_pca__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d01_pca\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d01_pca__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "05_Model_Comparison\\Regression_Comparison.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\05_Model_Comparison__Regression_Comparison.executed.ipynb"
+  },
+  "05_Model_Comparison\\Classification_Comparison.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\05_Model_Comparison__Classification_Comparison.executed.ipynb"
+  },
+  "05_Model_Comparison\\Clustering_Comparison.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\05_Model_Comparison__Clustering_Comparison.executed.ipynb"
+  },
+  "01_Regression\\r02_polynomial_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r02_polynomial_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "01_Regression\\r02_polynomial_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r02_polynomial_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "01_Regression\\r02_polynomial_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r02_polynomial_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "01_Regression\\r02_polynomial_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r02_polynomial_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "01_Regression\\r03_ridge_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r03_ridge_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "01_Regression\\r03_ridge_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r03_ridge_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "01_Regression\\r03_ridge_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r03_ridge_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "01_Regression\\r03_ridge_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r03_ridge_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "01_Regression\\r04_lasso_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r04_lasso_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "01_Regression\\r04_lasso_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r04_lasso_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "01_Regression\\r04_lasso_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r04_lasso_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "01_Regression\\r04_lasso_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r04_lasso_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "01_Regression\\r05_elasticnet_regression\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r05_elasticnet_regression__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "01_Regression\\r05_elasticnet_regression\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r05_elasticnet_regression__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "01_Regression\\r05_elasticnet_regression\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r05_elasticnet_regression__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "01_Regression\\r05_elasticnet_regression\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\01_Regression__r05_elasticnet_regression__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c02_knn\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c02_knn__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c02_knn\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c02_knn__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c02_knn\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c02_knn__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c02_knn\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c02_knn__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c03_svm\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c03_svm__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c03_svm\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c03_svm__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c03_svm\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c03_svm__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c03_svm\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c03_svm__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c04_decision_tree\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c04_decision_tree__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c04_decision_tree\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c04_decision_tree__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c04_decision_tree\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c04_decision_tree__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c05_random_forest\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c05_random_forest__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c05_random_forest\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c05_random_forest__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c05_random_forest\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c05_random_forest__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c05_random_forest\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c05_random_forest__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c06_naive_bayes\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c06_naive_bayes__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c06_naive_bayes\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c06_naive_bayes__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c06_naive_bayes\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c06_naive_bayes__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c06_naive_bayes\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c06_naive_bayes__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "02_Classification\\c07_gradient_boosting\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c07_gradient_boosting__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "02_Classification\\c07_gradient_boosting\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c07_gradient_boosting__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "02_Classification\\c07_gradient_boosting\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c07_gradient_boosting__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "02_Classification\\c07_gradient_boosting\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\02_Classification__c07_gradient_boosting__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "03_Clustering\\k02_dbscan\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k02_dbscan__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "03_Clustering\\k02_dbscan\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k02_dbscan__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "03_Clustering\\k02_dbscan\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k02_dbscan__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "03_Clustering\\k02_dbscan\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k02_dbscan__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "03_Clustering\\k03_hierarchical\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k03_hierarchical__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "03_Clustering\\k03_hierarchical\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k03_hierarchical__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "03_Clustering\\k03_hierarchical\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k03_hierarchical__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "03_Clustering\\k03_hierarchical\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\03_Clustering__k03_hierarchical__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d02_tsne\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d02_tsne__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d02_tsne\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d02_tsne__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d02_tsne\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d02_tsne__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d02_tsne\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d02_tsne__notebooks__04_Model_Interpretation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d03_umap\\notebooks\\01_Data_Understanding_and_EDA.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d03_umap__notebooks__01_Data_Understanding_and_EDA.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d03_umap\\notebooks\\02_Data_Preprocessing_and_Feature_Engineering.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d03_umap__notebooks__02_Data_Preprocessing_and_Feature_Engineering.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d03_umap\\notebooks\\03_Model_Training_and_Evaluation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d03_umap__notebooks__03_Model_Training_and_Evaluation.executed.ipynb"
+  },
+  "04_Dimensionality_Reduction\\d03_umap\\notebooks\\04_Model_Interpretation.ipynb": {
+    "status": "executed",
+    "output": "execution_reports\\04_Dimensionality_Reduction__d03_umap__notebooks__04_Model_Interpretation.executed.ipynb"
+  }
+}

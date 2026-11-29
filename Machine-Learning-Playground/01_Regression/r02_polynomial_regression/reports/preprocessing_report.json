@@ -1,0 +1,28 @@
+{
+  "project_id": "r02_polynomial_regression",
+  "stratified": false,
+  "numeric_features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    4000,
+    8
+  ],
+  "test_shape": [
+    1000,
+    8
+  ],
+  "transformed_train_shape": [
+    4000,
+    8
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

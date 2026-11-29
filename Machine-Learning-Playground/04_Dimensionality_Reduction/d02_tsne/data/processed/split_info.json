@@ -1,0 +1,27 @@
+{
+  "n_train": 3200,
+  "n_test": 800,
+  "numeric_features": [
+    "input1",
+    "input2",
+    "input3",
+    "input4",
+    "input5",
+    "input6",
+    "input7",
+    "input8",
+    "input9",
+    "input10",
+    "input11",
+    "input12",
+    "input13",
+    "input14",
+    "input15",
+    "input16"
+  ],
+  "categorical_features": [],
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": false,
+  "leakage_note": "Imputers/scalers/encoders are fitted inside the Pipeline on training folds only."
+}

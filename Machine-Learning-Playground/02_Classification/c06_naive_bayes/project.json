@@ -1,0 +1,8 @@
+{
+  "project_id": "c06_naive_bayes",
+  "algorithm": "Naive Bayes",
+  "category": "classification",
+  "dataset_name": "OpenML: vote (v1)",
+  "source_url": "https://www.openml.org/d/116",
+  "random_state": 42
+}

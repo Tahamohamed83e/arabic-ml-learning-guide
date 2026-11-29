@@ -1,0 +1,176 @@
+{
+  "shape": [
+    435,
+    17
+  ],
+  "dtypes": {
+    "handicapped-infants": "object",
+    "water-project-cost-sharing": "object",
+    "adoption-of-the-budget-resolution": "object",
+    "physician-fee-freeze": "object",
+    "el-salvador-aid": "object",
+    "religious-groups-in-schools": "object",
+    "anti-satellite-test-ban": "object",
+    "aid-to-nicaraguan-contras": "object",
+    "mx-missile": "object",
+    "immigration": "object",
+    "synfuels-corporation-cutback": "object",
+    "education-spending": "object",
+    "superfund-right-to-sue": "object",
+    "crime": "object",
+    "duty-free-exports": "object",
+    "export-administration-act-south-africa": "object",
+    "target": "object"
+  },
+  "missing_values": {
+    "handicapped-infants": 12,
+    "water-project-cost-sharing": 48,
+    "adoption-of-the-budget-resolution": 11,
+    "physician-fee-freeze": 11,
+    "el-salvador-aid": 15,
+    "religious-groups-in-schools": 11,
+    "anti-satellite-test-ban": 14,
+    "aid-to-nicaraguan-contras": 15,
+    "mx-missile": 22,
+    "immigration": 7,
+    "synfuels-corporation-cutback": 21,
+    "education-spending": 31,
+    "superfund-right-to-sue": 25,
+    "crime": 17,
+    "duty-free-exports": 28,
+    "export-administration-act-south-africa": 104,
+    "target": 0
+  },
+  "duplicate_rows": 93,
+  "numerical_summary": {},
+  "categorical_summary": {
+    "handicapped-infants": {
+      "count": 423,
+      "unique": 2,
+      "top": "n",
+      "freq": 236
+    },
+    "water-project-cost-sharing": {
+      "count": 387,
+      "unique": 2,
+      "top": "y",
+      "freq": 195
+    },
+    "adoption-of-the-budget-resolution": {
+      "count": 424,
+      "unique": 2,
+      "top": "y",
+      "freq": 253
+    },
+    "physician-fee-freeze": {
+      "count": 424,
+      "unique": 2,
+      "top": "n",
+      "freq": 247
+    },
+    "el-salvador-aid": {
+      "count": 420,
+      "unique": 2,
+      "top": "y",
+      "freq": 212
+    },
+    "religious-groups-in-schools": {
+      "count": 424,
+      "unique": 2,
+      "top": "y",
+      "freq": 272
+    },
+    "anti-satellite-test-ban": {
+      "count": 421,
+      "unique": 2,
+      "top": "y",
+      "freq": 239
+    },
+    "aid-to-nicaraguan-contras": {
+      "count": 420,
+      "unique": 2,
+      "top": "y",
+      "freq": 242
+    },
+    "mx-missile": {
+      "count": 413,
+      "unique": 2,
+      "top": "y",
+      "freq": 207
+    },
+    "immigration": {
+      "count": 428,
+      "unique": 2,
+      "top": "y",
+      "freq": 216
+    },
+    "synfuels-corporation-cutback": {
+      "count": 414,
+      "unique": 2,
+      "top": "n",
+      "freq": 264
+    },
+    "education-spending": {
+      "count": 404,
+      "unique": 2,
+      "top": "n",
+      "freq": 233
+    },
+    "superfund-right-to-sue": {
+      "count": 410,
+      "unique": 2,
+      "top": "y",
+      "freq": 209
+    },
+    "crime": {
+      "count": 418,
+      "unique": 2,
+      "top": "y",
+      "freq": 248
+    },
+    "duty-free-exports": {
+      "count": 407,
+      "unique": 2,
+      "top": "n",
+      "freq": 233
+    },
+    "export-administration-act-south-africa": {
+      "count": 331,
+      "unique": 2,
+      "top": "y",
+      "freq": 269
+    },
+    "target": {
+      "count": 435,
+      "unique": 2,
+      "top": "democrat",
+      "freq": 267
+    }
+  },
+  "numerical_features": [],
+  "categorical_features": [
+    "handicapped-infants",
+    "water-project-cost-sharing",
+    "adoption-of-the-budget-resolution",
+    "physician-fee-freeze",
+    "el-salvador-aid",
+    "religious-groups-in-schools",
+    "anti-satellite-test-ban",
+    "aid-to-nicaraguan-contras",
+    "mx-missile",
+    "immigration",
+    "synfuels-corporation-cutback",
+    "education-spending",
+    "superfund-right-to-sue",
+    "crime",
+    "duty-free-exports",
+    "export-administration-act-south-africa",
+    "target"
+  ],
+  "outlier_counts_iqr": {},
+  "target_distribution": {
+    "democrat": 267,
+    "republican": 168
+  },
+  "target_type": "categorical"
+}

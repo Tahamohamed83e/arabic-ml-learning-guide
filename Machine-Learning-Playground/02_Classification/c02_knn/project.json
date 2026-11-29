@@ -1,0 +1,8 @@
+{
+  "project_id": "c02_knn",
+  "algorithm": "K-Nearest Neighbors",
+  "category": "classification",
+  "dataset_name": "scikit-learn: load_iris",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html",
+  "random_state": 42
+}

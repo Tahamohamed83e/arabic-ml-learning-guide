@@ -1,0 +1,35 @@
+{
+  "project_id": "r01_linear_regression",
+  "algorithm": "Linear Regression",
+  "category": "regression",
+  "dataset_name": "scikit-learn: load_diabetes",
+  "source_kind": "sklearn",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html",
+  "target_description": "Quantitative measure of diabetes progression after one year (larger = worse).",
+  "why_appropriate": "Ten standardized clinical predictors and a continuous target make the linear assumption visible, testable and easy to diagnose with residual plots.",
+  "notes": "Real clinical dataset distributed with scikit-learn (originally from the UCI diabetes study).",
+  "rows": 442,
+  "columns": 11,
+  "feature_columns": [
+    "age",
+    "sex",
+    "bmi",
+    "bp",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "151.0",
+    "75.0",
+    "141.0",
+    "206.0",
+    "135.0"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:22.868419+00:00",
+  "openml_details": {}
+}

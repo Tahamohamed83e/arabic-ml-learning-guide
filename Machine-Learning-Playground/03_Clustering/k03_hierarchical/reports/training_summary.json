@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__n_clusters": 2,
+    "model__linkage": "average"
+  },
+  "best_selection_score": 0.47907466972849017
+}

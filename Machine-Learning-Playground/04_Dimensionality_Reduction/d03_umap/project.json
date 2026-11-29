@@ -1,0 +1,8 @@
+{
+  "project_id": "d03_umap",
+  "algorithm": "UMAP",
+  "category": "dimensionality_reduction",
+  "dataset_name": "OpenML: mfeat-factors (v1)",
+  "source_url": "https://www.openml.org/d/12",
+  "random_state": 42
+}

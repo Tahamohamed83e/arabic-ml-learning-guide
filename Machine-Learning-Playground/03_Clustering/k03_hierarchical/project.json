@@ -1,0 +1,8 @@
+{
+  "project_id": "k03_hierarchical",
+  "algorithm": "Hierarchical Clustering",
+  "category": "clustering",
+  "dataset_name": "OpenML: banknote-authentication (v1)",
+  "source_url": "https://www.openml.org/d/310",
+  "random_state": 42
+}

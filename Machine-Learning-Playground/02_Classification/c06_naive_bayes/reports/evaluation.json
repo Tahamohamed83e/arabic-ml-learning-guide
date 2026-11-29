@@ -1,0 +1,25 @@
+{
+  "Accuracy": 0.9540229885057471,
+  "Precision_weighted": 0.9540229885057471,
+  "Recall_weighted": 0.9540229885057471,
+  "F1_weighted": 0.9540229885057471,
+  "classes": [
+    "democrat",
+    "republican"
+  ],
+  "confusion_matrix": [
+    [
+      51,
+      2
+    ],
+    [
+      2,
+      32
+    ]
+  ],
+  "Precision_positive": 0.9411764705882353,
+  "Recall_positive": 0.9411764705882353,
+  "F1_positive": 0.9411764705882353,
+  "ROC_AUC": 0.9744728079911209,
+  "PR_AUC": 0.9422355168620333
+}

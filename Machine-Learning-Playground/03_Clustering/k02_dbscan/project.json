@@ -1,0 +1,8 @@
+{
+  "project_id": "k02_dbscan",
+  "algorithm": "DBSCAN",
+  "category": "clustering",
+  "dataset_name": "OpenML: seeds (v1)",
+  "source_url": "https://www.openml.org/d/149",
+  "random_state": 42
+}

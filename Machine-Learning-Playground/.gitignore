@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Large data / downloaded datasets
+*.csv
+*.parquet
+*.arff
+*.zip
+*.gz
+data/raw/*.csv
+data/processed/*.csv
+
+# Model artifacts (metrics JSON files are kept for the report)
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.onnx
+
+# Temporary / OS files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

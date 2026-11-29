@@ -1,0 +1,8 @@
+{
+  "project_id": "c05_random_forest",
+  "algorithm": "Random Forest",
+  "category": "classification",
+  "dataset_name": "OpenML: spambase (v1)",
+  "source_url": "https://www.openml.org/d/44",
+  "random_state": 42
+}

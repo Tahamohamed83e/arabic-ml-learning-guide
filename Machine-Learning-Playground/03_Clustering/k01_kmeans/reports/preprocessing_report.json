@@ -1,0 +1,33 @@
+{
+  "project_id": "k01_kmeans",
+  "stratified": false,
+  "numeric_features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    142,
+    13
+  ],
+  "test_shape": [
+    36,
+    13
+  ],
+  "transformed_train_shape": [
+    142,
+    13
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

@@ -1,0 +1,18 @@
+{
+  "n_train": 168,
+  "n_test": 42,
+  "numeric_features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
+  ],
+  "categorical_features": [],
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": false,
+  "leakage_note": "Imputers/scalers/encoders are fitted inside the Pipeline on training folds only."
+}

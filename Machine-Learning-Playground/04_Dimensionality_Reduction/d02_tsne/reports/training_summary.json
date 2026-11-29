@@ -1,0 +1,6 @@
+{
+  "best_params": {
+    "model__perplexity": 30
+  },
+  "best_selection_score": 1.2428803402246205
+}

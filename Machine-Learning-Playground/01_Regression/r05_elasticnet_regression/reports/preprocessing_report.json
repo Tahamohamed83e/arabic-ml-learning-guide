@@ -1,0 +1,31 @@
+{
+  "project_id": "r05_elasticnet_regression",
+  "stratified": false,
+  "numeric_features": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    1279,
+    11
+  ],
+  "test_shape": [
+    320,
+    11
+  ],
+  "transformed_train_shape": [
+    1279,
+    11
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

@@ -1,0 +1,8 @@
+{
+  "project_id": "r01_linear_regression",
+  "algorithm": "Linear Regression",
+  "category": "regression",
+  "dataset_name": "scikit-learn: load_diabetes",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html",
+  "random_state": 42
+}

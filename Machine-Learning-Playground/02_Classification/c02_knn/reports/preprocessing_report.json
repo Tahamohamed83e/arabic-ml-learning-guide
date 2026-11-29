@@ -1,0 +1,24 @@
+{
+  "project_id": "c02_knn",
+  "stratified": true,
+  "numeric_features": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    120,
+    4
+  ],
+  "test_shape": [
+    30,
+    4
+  ],
+  "transformed_train_shape": [
+    120,
+    4
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

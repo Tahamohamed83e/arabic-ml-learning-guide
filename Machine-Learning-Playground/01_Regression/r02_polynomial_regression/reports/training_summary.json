@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__fit_intercept": true,
+    "poly__degree": 1
+  },
+  "best_cv_score": -0.7428414961723364
+}

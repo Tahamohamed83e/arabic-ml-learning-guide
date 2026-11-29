@@ -1,0 +1,8 @@
+{
+  "project_id": "k01_kmeans",
+  "algorithm": "K-Means",
+  "category": "clustering",
+  "dataset_name": "scikit-learn: load_wine",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html",
+  "random_state": 42
+}

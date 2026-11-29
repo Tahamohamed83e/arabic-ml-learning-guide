@@ -1,0 +1,45 @@
+{
+  "project_id": "r03_ridge_regression",
+  "stratified": false,
+  "numeric_features": [
+    "City_MPG",
+    "Highway_MPG",
+    "Air_Bags_standard",
+    "Drive_train_type",
+    "Number_of_cylinders",
+    "Engine_size",
+    "Horsepower",
+    "RPM",
+    "Engine_revolutions_per_mile",
+    "Manual_transmission_available",
+    "Fuel_tank_capacity",
+    "Passenger_capacity",
+    "Length",
+    "Wheelbase",
+    "Width",
+    "U-turn_space",
+    "Rear_seat_room",
+    "Luggage_capacity",
+    "Weight",
+    "Domestic",
+    "horsepower_per_weight",
+    "engine_size_per_cylinder"
+  ],
+  "categorical_features": [
+    "Manufacturer",
+    "Type"
+  ],
+  "train_shape": [
+    74,
+    24
+  ],
+  "test_shape": [
+    19,
+    24
+  ],
+  "transformed_train_shape": [
+    74,
+    58
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

@@ -1,0 +1,24 @@
+{
+  "project_id": "k03_hierarchical",
+  "stratified": false,
+  "numeric_features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    1097,
+    4
+  ],
+  "test_shape": [
+    275,
+    4
+  ],
+  "transformed_train_shape": [
+    1097,
+    4
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

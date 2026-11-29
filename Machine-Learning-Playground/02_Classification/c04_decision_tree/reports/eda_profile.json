@@ -1,0 +1,86 @@
+{
+  "shape": [
+    1728,
+    7
+  ],
+  "dtypes": {
+    "buying": "object",
+    "maint": "object",
+    "doors": "object",
+    "persons": "object",
+    "lug_boot": "object",
+    "safety": "object",
+    "target": "object"
+  },
+  "missing_values": {
+    "buying": 0,
+    "maint": 0,
+    "doors": 0,
+    "persons": 0,
+    "lug_boot": 0,
+    "safety": 0,
+    "target": 0
+  },
+  "duplicate_rows": 0,
+  "numerical_summary": {},
+  "categorical_summary": {
+    "buying": {
+      "count": 1728,
+      "unique": 4,
+      "top": "vhigh",
+      "freq": 432
+    },
+    "maint": {
+      "count": 1728,
+      "unique": 4,
+      "top": "vhigh",
+      "freq": 432
+    },
+    "doors": {
+      "count": 1728,
+      "unique": 4,
+      "top": "2",
+      "freq": 432
+    },
+    "persons": {
+      "count": 1728,
+      "unique": 3,
+      "top": "2",
+      "freq": 576
+    },
+    "lug_boot": {
+      "count": 1728,
+      "unique": 3,
+      "top": "small",
+      "freq": 576
+    },
+    "safety": {
+      "count": 1728,
+      "unique": 3,
+      "top": "low",
+      "freq": 576
+    },
+    "target": {
+      "count": 1728,
+      "unique": 2,
+      "top": "P",
+      "freq": 1210
+    }
+  },
+  "numerical_features": [],
+  "categorical_features": [
+    "buying",
+    "maint",
+    "doors",
+    "persons",
+    "lug_boot",
+    "safety",
+    "target"
+  ],
+  "outlier_counts_iqr": {},
+  "target_distribution": {
+    "P": 1210,
+    "N": 518
+  },
+  "target_type": "categorical"
+}

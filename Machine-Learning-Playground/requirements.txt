@@ -1,0 +1,18 @@
+# Core data science stack
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+scikit-learn>=1.4
+
+# Dimensionality reduction project (d03_umap)
+umap-learn>=0.5.5
+
+# Notebook execution / validation
+jupyter>=1.0
+nbformat>=5.9
+nbconvert>=7.16
+
+# Optional: Kaggle API for users who want to replace alternative datasets
+# kaggle>=1.6

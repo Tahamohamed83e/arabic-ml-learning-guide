@@ -1,0 +1,35 @@
+{
+  "project_id": "r04_lasso_regression",
+  "stratified": false,
+  "numeric_features": [
+    "Density",
+    "Age",
+    "Weight",
+    "Height",
+    "Neck",
+    "Chest",
+    "Abdomen",
+    "Hip",
+    "Thigh",
+    "Knee",
+    "Ankle",
+    "Biceps",
+    "Forearm",
+    "Wrist",
+    "weight_height_ratio"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    201,
+    15
+  ],
+  "test_shape": [
+    51,
+    15
+  ],
+  "transformed_train_shape": [
+    201,
+    15
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

@@ -1,0 +1,7 @@
+{
+  "Silhouette": 0.22479089225459065,
+  "Davies_Bouldin": 0.7094666592182806,
+  "Calinski_Harabasz": 4.16068617728995,
+  "n_clusters": 2,
+  "n_noise_points": 2
+}

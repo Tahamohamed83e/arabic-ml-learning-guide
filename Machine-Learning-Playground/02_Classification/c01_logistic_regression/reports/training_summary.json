@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__C": 10.0,
+    "model__solver": "liblinear"
+  },
+  "best_cv_score": 0.780774724537752
+}

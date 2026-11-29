@@ -1,0 +1,315 @@
+{
+  "shape": [
+    1000,
+    21
+  ],
+  "dtypes": {
+    "checking_status": "object",
+    "duration": "int64",
+    "credit_history": "object",
+    "purpose": "object",
+    "credit_amount": "int64",
+    "savings_status": "object",
+    "employment": "object",
+    "installment_commitment": "int64",
+    "personal_status": "object",
+    "other_parties": "object",
+    "residence_since": "int64",
+    "property_magnitude": "object",
+    "age": "int64",
+    "other_payment_plans": "object",
+    "housing": "object",
+    "existing_credits": "int64",
+    "job": "object",
+    "num_dependents": "int64",
+    "own_telephone": "object",
+    "foreign_worker": "object",
+    "target": "object"
+  },
+  "missing_values": {
+    "checking_status": 0,
+    "duration": 0,
+    "credit_history": 0,
+    "purpose": 0,
+    "credit_amount": 0,
+    "savings_status": 0,
+    "employment": 0,
+    "installment_commitment": 0,
+    "personal_status": 0,
+    "other_parties": 0,
+    "residence_since": 0,
+    "property_magnitude": 0,
+    "age": 0,
+    "other_payment_plans": 0,
+    "housing": 0,
+    "existing_credits": 0,
+    "job": 0,
+    "num_dependents": 0,
+    "own_telephone": 0,
+    "foreign_worker": 0,
+    "target": 0
+  },
+  "duplicate_rows": 0,
+  "numerical_summary": {
+    "duration": {
+      "count": 1000.0,
+      "mean": 20.903,
+      "std": 12.0588144528,
+      "min": 4.0,
+      "25%": 12.0,
+      "50%": 18.0,
+      "75%": 24.0,
+      "max": 72.0
+    },
+    "credit_amount": {
+      "count": 1000.0,
+      "mean": 3271.258,
+      "std": 2822.7368759604,
+      "min": 250.0,
+      "25%": 1365.5,
+      "50%": 2319.5,
+      "75%": 3972.25,
+      "max": 18424.0
+    },
+    "installment_commitment": {
+      "count": 1000.0,
+      "mean": 2.973,
+      "std": 1.1187146743,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "residence_since": {
+      "count": 1000.0,
+      "mean": 2.845,
+      "std": 1.1037178957,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "age": {
+      "count": 1000.0,
+      "mean": 35.546,
+      "std": 11.3754685743,
+      "min": 19.0,
+      "25%": 27.0,
+      "50%": 33.0,
+      "75%": 42.0,
+      "max": 75.0
+    },
+    "existing_credits": {
+      "count": 1000.0,
+      "mean": 1.407,
+      "std": 0.5776544682,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 4.0
+    },
+    "num_dependents": {
+      "count": 1000.0,
+      "mean": 1.155,
+      "std": 0.3620857718,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 2.0
+    }
+  },
+  "categorical_summary": {
+    "checking_status": {
+      "count": 1000,
+      "unique": 4,
+      "top": "no checking",
+      "freq": 394
+    },
+    "credit_history": {
+      "count": 1000,
+      "unique": 5,
+      "top": "existing paid",
+      "freq": 530
+    },
+    "purpose": {
+      "count": 1000,
+      "unique": 10,
+      "top": "radio/tv",
+      "freq": 280
+    },
+    "savings_status": {
+      "count": 1000,
+      "unique": 5,
+      "top": "<100",
+      "freq": 603
+    },
+    "employment": {
+      "count": 1000,
+      "unique": 5,
+      "top": "1<=X<4",
+      "freq": 339
+    },
+    "personal_status": {
+      "count": 1000,
+      "unique": 4,
+      "top": "male single",
+      "freq": 548
+    },
+    "other_parties": {
+      "count": 1000,
+      "unique": 3,
+      "top": "none",
+      "freq": 907
+    },
+    "property_magnitude": {
+      "count": 1000,
+      "unique": 4,
+      "top": "car",
+      "freq": 332
+    },
+    "other_payment_plans": {
+      "count": 1000,
+      "unique": 3,
+      "top": "none",
+      "freq": 814
+    },
+    "housing": {
+      "count": 1000,
+      "unique": 3,
+      "top": "own",
+      "freq": 713
+    },
+    "job": {
+      "count": 1000,
+      "unique": 4,
+      "top": "skilled",
+      "freq": 630
+    },
+    "own_telephone": {
+      "count": 1000,
+      "unique": 2,
+      "top": "none",
+      "freq": 596
+    },
+    "foreign_worker": {
+      "count": 1000,
+      "unique": 2,
+      "top": "yes",
+      "freq": 963
+    },
+    "target": {
+      "count": 1000,
+      "unique": 2,
+      "top": "good",
+      "freq": 700
+    }
+  },
+  "numerical_features": [
+    "duration",
+    "credit_amount",
+    "installment_commitment",
+    "residence_since",
+    "age",
+    "existing_credits",
+    "num_dependents"
+  ],
+  "categorical_features": [
+    "checking_status",
+    "credit_history",
+    "purpose",
+    "savings_status",
+    "employment",
+    "personal_status",
+    "other_parties",
+    "property_magnitude",
+    "other_payment_plans",
+    "housing",
+    "job",
+    "own_telephone",
+    "foreign_worker",
+    "target"
+  ],
+  "outlier_counts_iqr": {
+    "duration": 70,
+    "credit_amount": 72,
+    "installment_commitment": 0,
+    "residence_since": 0,
+    "age": 23,
+    "existing_credits": 6,
+    "num_dependents": 155
+  },
+  "target_distribution": {
+    "good": 700,
+    "bad": 300
+  },
+  "target_type": "categorical",
+  "correlation_matrix": {
+    "duration": {
+      "duration": 1.0,
+      "credit_amount": 0.6249841983,
+      "installment_commitment": 0.0747488163,
+      "residence_since": 0.0340672016,
+      "age": -0.036136374,
+      "existing_credits": -0.0112835974,
+      "num_dependents": -0.0238344754
+    },
+    "credit_amount": {
+      "duration": 0.6249841983,
+      "credit_amount": 1.0,
+      "installment_commitment": -0.2713157012,
+      "residence_since": 0.0289263231,
+      "age": 0.0327164167,
+      "existing_credits": 0.0207945517,
+      "num_dependents": 0.0171421542
+    },
+    "installment_commitment": {
+      "duration": 0.0747488163,
+      "credit_amount": -0.2713157012,
+      "installment_commitment": 1.0,
+      "residence_since": 0.0493023708,
+      "age": 0.0582656844,
+      "existing_credits": 0.0216687426,
+      "num_dependents": -0.071206943
+    },
+    "residence_since": {
+      "duration": 0.0340672016,
+      "credit_amount": 0.0289263231,
+      "installment_commitment": 0.0493023708,
+      "residence_since": 1.0,
+      "age": 0.266419184,
+      "existing_credits": 0.0896252326,
+      "num_dependents": 0.042643426
+    },
+    "age": {
+      "duration": -0.036136374,
+      "credit_amount": 0.0327164167,
+      "installment_commitment": 0.0582656844,
+      "residence_since": 0.266419184,
+      "age": 1.0,
+      "existing_credits": 0.1492535822,
+      "num_dependents": 0.1182008328
+    },
+    "existing_credits": {
+      "duration": -0.0112835974,
+      "credit_amount": 0.0207945517,
+      "installment_commitment": 0.0216687426,
+      "residence_since": 0.0896252326,
+      "age": 0.1492535822,
+      "existing_credits": 1.0,
+      "num_dependents": 0.1096667004
+    },
+    "num_dependents": {
+      "duration": -0.0238344754,
+      "credit_amount": 0.0171421542,
+      "installment_commitment": -0.071206943,
+      "residence_since": 0.042643426,
+      "age": 0.1182008328,
+      "existing_credits": 0.1096667004,
+      "num_dependents": 1.0
+    }
+  }
+}

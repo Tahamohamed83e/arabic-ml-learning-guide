@@ -1,0 +1,25 @@
+{
+  "Accuracy": 0.76,
+  "Precision_weighted": 0.7521829521829523,
+  "Recall_weighted": 0.76,
+  "F1_weighted": 0.7547619047619049,
+  "classes": [
+    "bad",
+    "good"
+  ],
+  "confusion_matrix": [
+    [
+      32,
+      28
+    ],
+    [
+      20,
+      120
+    ]
+  ],
+  "Precision_positive": 0.8108108108108109,
+  "Recall_positive": 0.8571428571428571,
+  "F1_positive": 0.8333333333333334,
+  "ROC_AUC": 0.7495238095238095,
+  "PR_AUC": 0.8552112650143184
+}

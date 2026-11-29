@@ -1,0 +1,29 @@
+{
+  "project_id": "c02_knn",
+  "algorithm": "K-Nearest Neighbors",
+  "category": "classification",
+  "dataset_name": "scikit-learn: load_iris",
+  "source_kind": "sklearn",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html",
+  "target_description": "Iris species: setosa, versicolor or virginica.",
+  "why_appropriate": "Four interpretable measurements and three well-separated classes make the distance-based decision boundary and the effect of K easy to see.",
+  "notes": "",
+  "rows": 150,
+  "columns": 5,
+  "feature_columns": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:23.020607+00:00",
+  "openml_details": {}
+}

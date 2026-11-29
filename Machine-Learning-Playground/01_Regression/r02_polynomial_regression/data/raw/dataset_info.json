@@ -1,0 +1,33 @@
+{
+  "project_id": "r02_polynomial_regression",
+  "algorithm": "Polynomial Regression",
+  "category": "regression",
+  "dataset_name": "scikit-learn: fetch_california_housing",
+  "source_kind": "sklearn",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html",
+  "target_description": "Median house value in California districts, in units of 100,000 USD.",
+  "why_appropriate": "Clear nonlinear relationships between location/income/age features and house value; polynomial terms and interaction effects are easy to motivate.",
+  "notes": "20,640 districts; the EDA samples rows for pairplots to keep computation reasonable.",
+  "rows": 5000,
+  "columns": 9,
+  "feature_columns": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "0.477",
+    "0.458",
+    "5.00001",
+    "2.186",
+    "2.78"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:22.911376+00:00",
+  "openml_details": {}
+}

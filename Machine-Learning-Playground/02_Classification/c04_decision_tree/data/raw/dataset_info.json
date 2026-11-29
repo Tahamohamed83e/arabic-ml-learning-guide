@@ -1,0 +1,58 @@
+{
+  "project_id": "c04_decision_tree",
+  "algorithm": "Decision Tree",
+  "category": "classification",
+  "dataset_name": "OpenML: car (v2)",
+  "source_kind": "openml",
+  "source_url": "https://www.openml.org/d/40975",
+  "target_description": "Car acceptability class: unacceptable, acceptable, good or very good (binaryClass in OpenML).",
+  "why_appropriate": "All-categorical attributes are natural for split-based trees; the printed tree is a genuinely interpretable rule set for students.",
+  "notes": "",
+  "rows": 1728,
+  "columns": 7,
+  "feature_columns": [
+    "buying",
+    "maint",
+    "doors",
+    "persons",
+    "lug_boot",
+    "safety"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:23.063653+00:00",
+  "openml_details": {
+    "id": "991",
+    "name": "car",
+    "version": "2",
+    "description_version": "1",
+    "format": "ARFF",
+    "upload_date": "2014-10-04T22:44:31",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/53525/car.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/0991/dataset_991.pq",
+    "file_id": "53525",
+    "default_target_attribute": "binaryClass",
+    "tag": [
+      "Automobiles",
+      "Data Science",
+      "derived",
+      "mythbusting_1",
+      "study_1",
+      "study_15",
+      "study_20",
+      "study_41",
+      "study_7"
+    ],
+    "visibility": "public",
+    "status": "active",
+    "processing_date": "2020-11-20 20:17:54",
+    "md5_checksum": "49c57b793eef1b8e55f297e5e019fdbf"
+  }
+}

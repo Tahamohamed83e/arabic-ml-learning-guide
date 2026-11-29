@@ -1,0 +1,8 @@
+{
+  "project_id": "c01_logistic_regression",
+  "algorithm": "Logistic Regression",
+  "category": "classification",
+  "dataset_name": "OpenML: diabetes (v1)",
+  "source_url": "https://www.openml.org/d/37",
+  "random_state": 42
+}

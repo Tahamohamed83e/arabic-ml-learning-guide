@@ -1,0 +1,8 @@
+{
+  "project_id": "r05_elasticnet_regression",
+  "algorithm": "ElasticNet Regression",
+  "category": "regression",
+  "dataset_name": "OpenML: wine-quality-red (v1)",
+  "source_url": "https://www.openml.org/d/336",
+  "random_state": 42
+}

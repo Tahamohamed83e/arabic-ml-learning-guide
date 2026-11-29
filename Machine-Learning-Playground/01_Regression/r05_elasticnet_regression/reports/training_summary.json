@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__alpha": 0.01,
+    "model__l1_ratio": 0.8
+  },
+  "best_cv_score": -0.660413040305511
+}

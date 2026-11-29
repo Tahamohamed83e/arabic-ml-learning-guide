@@ -1,0 +1,6 @@
+{
+  "best_params": {
+    "model__n_components": 10
+  },
+  "best_selection_score": 1.213254131726389
+}

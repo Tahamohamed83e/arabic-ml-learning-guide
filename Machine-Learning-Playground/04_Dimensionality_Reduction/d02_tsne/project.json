@@ -1,0 +1,8 @@
+{
+  "project_id": "d02_tsne",
+  "algorithm": "t-SNE",
+  "category": "dimensionality_reduction",
+  "dataset_name": "OpenML: pendigits (v1)",
+  "source_url": "https://www.openml.org/d/32",
+  "random_state": 42
+}

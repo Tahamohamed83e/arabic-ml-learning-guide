@@ -1,0 +1,56 @@
+{
+  "project_id": "k02_dbscan",
+  "algorithm": "DBSCAN",
+  "category": "clustering",
+  "dataset_name": "OpenML: seeds (v1)",
+  "source_kind": "openml",
+  "source_url": "https://www.openml.org/d/149",
+  "target_description": "Wheat cultivar label, used ONLY as external validation.",
+  "why_appropriate": "Small, compact numerical clusters let eps/min_samples be tuned by silhouette and noise behaviour discussed explicitly.",
+  "notes": "",
+  "rows": 210,
+  "columns": 8,
+  "feature_columns": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
+  ],
+  "target_column": "target",
+  "target_values_sample": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "retrieved_at_utc": "2026-11-29T00:50:23.292487+00:00",
+  "openml_details": {
+    "id": "1499",
+    "name": "seeds",
+    "version": "1",
+    "description_version": "1",
+    "format": "ARFF",
+    "upload_date": "2015-05-25T22:06:59",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/1592291/seeds.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/1499/dataset_1499.pq",
+    "file_id": "1592291",
+    "default_target_attribute": "Class",
+    "tag": [
+      "Agriculture",
+      "Food Science",
+      "mf_less_than_80",
+      "study_123",
+      "study_50",
+      "study_7"
+    ],
+    "visibility": "public",
+    "status": "active",
+    "processing_date": "2018-10-03 21:36:46",
+    "md5_checksum": "e997c7fed8ca4ba9333e89b25ba8f695"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "n_train": 1279,
+  "n_test": 320,
+  "numeric_features": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "categorical_features": [],
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": false,
+  "leakage_note": "Imputers/scalers/encoders are fitted inside the Pipeline on training folds only."
+}

@@ -1,0 +1,8 @@
+{
+  "project_id": "r02_polynomial_regression",
+  "algorithm": "Polynomial Regression",
+  "category": "regression",
+  "dataset_name": "scikit-learn: fetch_california_housing",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html",
+  "random_state": 42
+}

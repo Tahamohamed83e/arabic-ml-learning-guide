@@ -1,0 +1,27 @@
+{
+  "project_id": "k02_dbscan",
+  "stratified": false,
+  "numeric_features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    168,
+    7
+  ],
+  "test_shape": [
+    42,
+    7
+  ],
+  "transformed_train_shape": [
+    168,
+    7
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

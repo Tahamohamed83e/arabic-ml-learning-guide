@@ -1,0 +1,28 @@
+{
+  "project_id": "c01_logistic_regression",
+  "stratified": true,
+  "numeric_features": [
+    "preg",
+    "plas",
+    "pres",
+    "skin",
+    "insu",
+    "mass",
+    "pedi",
+    "age"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    614,
+    8
+  ],
+  "test_shape": [
+    154,
+    8
+  ],
+  "transformed_train_shape": [
+    614,
+    8
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

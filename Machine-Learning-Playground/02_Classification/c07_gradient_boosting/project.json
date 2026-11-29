@@ -1,0 +1,8 @@
+{
+  "project_id": "c07_gradient_boosting",
+  "algorithm": "Gradient Boosting",
+  "category": "classification",
+  "dataset_name": "OpenML: credit-g (v1)",
+  "source_url": "https://www.openml.org/d/31",
+  "random_state": 42
+}

@@ -1,0 +1,6 @@
+{
+  "best_params": {
+    "model__fit_intercept": true
+  },
+  "best_cv_score": -55.394633328018564
+}

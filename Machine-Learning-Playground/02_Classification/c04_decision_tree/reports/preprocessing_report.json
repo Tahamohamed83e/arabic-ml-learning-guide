@@ -1,0 +1,26 @@
+{
+  "project_id": "c04_decision_tree",
+  "stratified": true,
+  "numeric_features": [],
+  "categorical_features": [
+    "buying",
+    "maint",
+    "doors",
+    "persons",
+    "lug_boot",
+    "safety"
+  ],
+  "train_shape": [
+    1382,
+    6
+  ],
+  "test_shape": [
+    346,
+    6
+  ],
+  "transformed_train_shape": [
+    1382,
+    21
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

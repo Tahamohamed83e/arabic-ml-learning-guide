@@ -1,0 +1,19 @@
+{
+  "n_train": 4000,
+  "n_test": 1000,
+  "numeric_features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "categorical_features": [],
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": false,
+  "leakage_note": "Imputers/scalers/encoders are fitted inside the Pipeline on training folds only."
+}

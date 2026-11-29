@@ -1,0 +1,2 @@
+# Uses the repository-level dependency list.
+-r ../../requirements.txt

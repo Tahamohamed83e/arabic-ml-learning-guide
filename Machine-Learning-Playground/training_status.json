@@ -1,0 +1,92 @@
+{
+  "r01_linear_regression": {
+    "status": "trained",
+    "seconds": 13.9,
+    "metrics_path": "01_Regression\\r01_linear_regression\\reports\\metrics.json"
+  },
+  "r02_polynomial_regression": {
+    "status": "trained",
+    "seconds": 14.2,
+    "metrics_path": "01_Regression\\r02_polynomial_regression\\reports\\metrics.json"
+  },
+  "r03_ridge_regression": {
+    "status": "trained",
+    "seconds": 14.3,
+    "metrics_path": "01_Regression\\r03_ridge_regression\\reports\\metrics.json"
+  },
+  "r04_lasso_regression": {
+    "status": "trained",
+    "seconds": 14.3,
+    "metrics_path": "01_Regression\\r04_lasso_regression\\reports\\metrics.json"
+  },
+  "r05_elasticnet_regression": {
+    "status": "trained",
+    "seconds": 14.6,
+    "metrics_path": "01_Regression\\r05_elasticnet_regression\\reports\\metrics.json"
+  },
+  "c01_logistic_regression": {
+    "status": "trained",
+    "seconds": 13.9,
+    "metrics_path": "02_Classification\\c01_logistic_regression\\reports\\metrics.json"
+  },
+  "c02_knn": {
+    "status": "trained",
+    "seconds": 14.1,
+    "metrics_path": "02_Classification\\c02_knn\\reports\\metrics.json"
+  },
+  "c03_svm": {
+    "status": "trained",
+    "seconds": 15.6,
+    "metrics_path": "02_Classification\\c03_svm\\reports\\metrics.json"
+  },
+  "c04_decision_tree": {
+    "status": "trained",
+    "seconds": 15.8,
+    "metrics_path": "02_Classification\\c04_decision_tree\\reports\\metrics.json"
+  },
+  "c05_random_forest": {
+    "status": "trained",
+    "seconds": 42.0,
+    "metrics_path": "02_Classification\\c05_random_forest\\reports\\metrics.json"
+  },
+  "c06_naive_bayes": {
+    "status": "trained",
+    "seconds": 14.7,
+    "metrics_path": "02_Classification\\c06_naive_bayes\\reports\\metrics.json"
+  },
+  "c07_gradient_boosting": {
+    "status": "trained",
+    "seconds": 26.2,
+    "metrics_path": "02_Classification\\c07_gradient_boosting\\reports\\metrics.json"
+  },
+  "k01_kmeans": {
+    "status": "trained",
+    "seconds": 16.3,
+    "metrics_path": "03_Clustering\\k01_kmeans\\reports\\metrics.json"
+  },
+  "k02_dbscan": {
+    "status": "trained",
+    "seconds": 14.7,
+    "metrics_path": "03_Clustering\\k02_dbscan\\reports\\metrics.json"
+  },
+  "k03_hierarchical": {
+    "status": "trained",
+    "seconds": 15.4,
+    "metrics_path": "03_Clustering\\k03_hierarchical\\reports\\metrics.json"
+  },
+  "d01_pca": {
+    "status": "trained",
+    "seconds": 15.4,
+    "metrics_path": "04_Dimensionality_Reduction\\d01_pca\\reports\\metrics.json"
+  },
+  "d02_tsne": {
+    "status": "trained",
+    "seconds": 52.7,
+    "metrics_path": "04_Dimensionality_Reduction\\d02_tsne\\reports\\metrics.json"
+  },
+  "d03_umap": {
+    "status": "trained",
+    "seconds": 66.0,
+    "metrics_path": "04_Dimensionality_Reduction\\d03_umap\\reports\\metrics.json"
+  }
+}

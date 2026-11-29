@@ -1,0 +1,30 @@
+{
+  "project_id": "r01_linear_regression",
+  "stratified": false,
+  "numeric_features": [
+    "age",
+    "sex",
+    "bmi",
+    "bp",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "categorical_features": [],
+  "train_shape": [
+    353,
+    10
+  ],
+  "test_shape": [
+    89,
+    10
+  ],
+  "transformed_train_shape": [
+    353,
+    10
+  ],
+  "leakage_note": "Transformer fit happened after the split; CV will refit it inside each fold."
+}

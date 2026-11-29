@@ -1,0 +1,126 @@
+{
+  "shape": [
+    150,
+    5
+  ],
+  "dtypes": {
+    "sepal length (cm)": "float64",
+    "sepal width (cm)": "float64",
+    "petal length (cm)": "float64",
+    "petal width (cm)": "float64",
+    "target": "int64"
+  },
+  "missing_values": {
+    "sepal length (cm)": 0,
+    "sepal width (cm)": 0,
+    "petal length (cm)": 0,
+    "petal width (cm)": 0,
+    "target": 0
+  },
+  "duplicate_rows": 1,
+  "numerical_summary": {
+    "sepal length (cm)": {
+      "count": 150.0,
+      "mean": 5.8433333333,
+      "std": 0.828066128,
+      "min": 4.3,
+      "25%": 5.1,
+      "50%": 5.8,
+      "75%": 6.4,
+      "max": 7.9
+    },
+    "sepal width (cm)": {
+      "count": 150.0,
+      "mean": 3.0573333333,
+      "std": 0.4358662849,
+      "min": 2.0,
+      "25%": 2.8,
+      "50%": 3.0,
+      "75%": 3.3,
+      "max": 4.4
+    },
+    "petal length (cm)": {
+      "count": 150.0,
+      "mean": 3.758,
+      "std": 1.7652982333,
+      "min": 1.0,
+      "25%": 1.6,
+      "50%": 4.35,
+      "75%": 5.1,
+      "max": 6.9
+    },
+    "petal width (cm)": {
+      "count": 150.0,
+      "mean": 1.1993333333,
+      "std": 0.762237669,
+      "min": 0.1,
+      "25%": 0.3,
+      "50%": 1.3,
+      "75%": 1.8,
+      "max": 2.5
+    }
+  },
+  "categorical_summary": {},
+  "numerical_features": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "categorical_features": [],
+  "outlier_counts_iqr": {
+    "sepal length (cm)": 0,
+    "sepal width (cm)": 4,
+    "petal length (cm)": 0,
+    "petal width (cm)": 0
+  },
+  "target_distribution": {
+    "0": 50,
+    "1": 50,
+    "2": 50
+  },
+  "target_type": "categorical",
+  "correlation_matrix": {
+    "sepal length (cm)": {
+      "sepal length (cm)": 1.0,
+      "sepal width (cm)": -0.1175697841,
+      "petal length (cm)": 0.8717537759,
+      "petal width (cm)": 0.8179411263,
+      "target": 0.7825612318
+    },
+    "sepal width (cm)": {
+      "sepal length (cm)": -0.1175697841,
+      "sepal width (cm)": 1.0,
+      "petal length (cm)": -0.4284401043,
+      "petal width (cm)": -0.3661259325,
+      "target": -0.4266575608
+    },
+    "petal length (cm)": {
+      "sepal length (cm)": 0.8717537759,
+      "sepal width (cm)": -0.4284401043,
+      "petal length (cm)": 1.0,
+      "petal width (cm)": 0.9628654314,
+      "target": 0.949034699
+    },
+    "petal width (cm)": {
+      "sepal length (cm)": 0.8179411263,
+      "sepal width (cm)": -0.3661259325,
+      "petal length (cm)": 0.9628654314,
+      "petal width (cm)": 1.0,
+      "target": 0.9565473329
+    },
+    "target": {
+      "sepal length (cm)": 0.7825612318,
+      "sepal width (cm)": -0.4266575608,
+      "petal length (cm)": 0.949034699,
+      "petal width (cm)": 0.9565473329,
+      "target": 1.0
+    }
+  },
+  "top_target_correlations": {
+    "petal width (cm)": 0.9565473328764024,
+    "petal length (cm)": 0.9490346990083889,
+    "sepal length (cm)": 0.7825612318100821,
+    "sepal width (cm)": 0.42665756078112294
+  }
+}

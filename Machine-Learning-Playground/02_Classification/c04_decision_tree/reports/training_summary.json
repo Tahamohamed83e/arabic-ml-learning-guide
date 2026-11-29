@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1
+  },
+  "best_cv_score": 0.9862354617103486
+}

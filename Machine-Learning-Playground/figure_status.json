@@ -1,0 +1,92 @@
+{
+  "r01_linear_regression": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 8.7
+  },
+  "r02_polynomial_regression": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 13.7
+  },
+  "r03_ridge_regression": {
+    "status": "figures_generated",
+    "figure_count": 12,
+    "seconds": 9.5
+  },
+  "r04_lasso_regression": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 9.0
+  },
+  "r05_elasticnet_regression": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 9.3
+  },
+  "c01_logistic_regression": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 7.3
+  },
+  "c02_knn": {
+    "status": "figures_generated",
+    "figure_count": 9,
+    "seconds": 8.3
+  },
+  "c03_svm": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 9.1
+  },
+  "c04_decision_tree": {
+    "status": "figures_generated",
+    "figure_count": 7,
+    "seconds": 5.3
+  },
+  "c05_random_forest": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 10.0
+  },
+  "c06_naive_bayes": {
+    "status": "figures_generated",
+    "figure_count": 8,
+    "seconds": 5.8
+  },
+  "c07_gradient_boosting": {
+    "status": "figures_generated",
+    "figure_count": 11,
+    "seconds": 8.2
+  },
+  "k01_kmeans": {
+    "status": "figures_generated",
+    "figure_count": 9,
+    "seconds": 8.7
+  },
+  "k02_dbscan": {
+    "status": "figures_generated",
+    "figure_count": 9,
+    "seconds": 7.3
+  },
+  "k03_hierarchical": {
+    "status": "figures_generated",
+    "figure_count": 9,
+    "seconds": 6.9
+  },
+  "d01_pca": {
+    "status": "figures_generated",
+    "figure_count": 10,
+    "seconds": 9.2
+  },
+  "d02_tsne": {
+    "status": "figures_generated",
+    "figure_count": 8,
+    "seconds": 9.2
+  },
+  "d03_umap": {
+    "status": "figures_generated",
+    "figure_count": 8,
+    "seconds": 12.7
+  }
+}

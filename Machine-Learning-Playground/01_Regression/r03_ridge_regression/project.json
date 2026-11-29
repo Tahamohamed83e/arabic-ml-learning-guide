@@ -1,0 +1,8 @@
+{
+  "project_id": "r03_ridge_regression",
+  "algorithm": "Ridge Regression",
+  "category": "regression",
+  "dataset_name": "OpenML: auto93 (v1)",
+  "source_url": "https://www.openml.org/d/569",
+  "random_state": 42
+}

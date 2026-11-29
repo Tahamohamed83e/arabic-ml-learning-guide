@@ -1,0 +1,8 @@
+{
+  "project_id": "r04_lasso_regression",
+  "algorithm": "Lasso Regression",
+  "category": "regression",
+  "dataset_name": "OpenML: bodyfat (v1)",
+  "source_url": "https://www.openml.org/d/560",
+  "random_state": 42
+}

@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__n_neighbors": 15,
+    "model__min_dist": 0.1
+  },
+  "best_selection_score": 1.2247884511211893
+}

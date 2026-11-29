@@ -1,0 +1,8 @@
+{
+  "project_id": "c03_svm",
+  "algorithm": "Support Vector Machine",
+  "category": "classification",
+  "dataset_name": "OpenML: wdbc (v1)",
+  "source_url": "https://www.openml.org/d/15",
+  "random_state": 42
+}
